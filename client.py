@@ -26,7 +26,7 @@ RELAY_HOST   = "3.150.106.67"
 RELAY_PORT   = 9999
 RELAY_SECRET = "8574yhtreufgdh6378w4refghduy6tfg63y4398^&%^Ftgg37rg6df$RED4EDF%TRVBT%$#r5yh3je83ryhfdeycrfy"
 # ── GitHub raw URL to the latest client.py ────────────────────
-GITHUB_UPDATE_URL = "https://raw.githubusercontent.com/YOUR_ORG/YOUR_REPO/main/client.py"
+GITHUB_UPDATE_URL = "https://raw.githubusercontent.com/martijas/Maus2/refs/heads/main/client.py"
 # ──────────────────────────────────────────────────────────────
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
